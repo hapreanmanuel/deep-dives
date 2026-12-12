@@ -30,6 +30,8 @@ steps with given tests.
    takes seconds to open for the players who play the most.
 3. [Isolation levels](03-isolation-levels/README.md): after draw day, a safeguarding report that
    counted money nobody held, a prize pool paid out twice, and a withdrawal paid out twice.
+4. [Gap locks and deadlocks](04-gap-locks-and-deadlocks/README.md): on draw day, players buying
+   free numbers get errors at checkout, and the log fills with deadlocks.
 
 Planned scenarios, in build order: [ROADMAP.md](ROADMAP.md).
 

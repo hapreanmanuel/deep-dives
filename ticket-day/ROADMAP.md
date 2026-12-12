@@ -10,8 +10,6 @@ next, and some lessons rest on earlier ones.
 
 Builds on isolation-levels: wallets in the schema, and sessions that run transactions side by side.
 
-- **gap-locks-and-deadlocks:** "reserve the number if it's free" deadlocks under load. Gap and
-  next-key locks under REPEATABLE READ, reading a deadlock report.
 - **locks-on-scanned-rows:** checkout waits while a cleanup runs. InnoDB locks every index record
   it scans, so a missing index turns a small update into a table lock.
 - **hot-rows:** draw-day purchases queue up behind one counter. A single hot row serialises every

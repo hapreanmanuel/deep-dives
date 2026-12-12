@@ -22,7 +22,6 @@
         <module>kafka</module>
         <module>01-partitions-and-key-ordering</module>
         <module>02-offset-commits</module>
-        <module>03-rebalances-mid-batch</module>
     </modules>
 
     <properties>

@@ -1,0 +1,6 @@
+.idea/
+*.iml
+target/
+
+# Study notes until the deep dive is built
+logs-replication/
